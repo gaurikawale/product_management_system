@@ -1,50 +1,29 @@
-PRODUCT MANAGEMENT SYSTEM
-1. project overview
-The project management system is a web based application developed to manage product product efficiently. It allows to add,update,deleteand search products. 
-2. Objective
-Manage product details.
+# Product Management System
 
-Perform CRUD operations.
+## 1. Project Overview
+The Product Management System is a web-based application developed to manage product information efficiently. It allows users to add, view, update, delete and search products.
 
-Provide a clean and responsive user interface.
+## 2. Objectives
+- Manage product details.
+- Perform CRUD operations.
+- Provide a clean and responsive user interface.
+- Connect frontend with backend APIs.
 
-Connect frontend with backend APIs.
+## 3. Technologies Used
 
-3. Technologies Used
-Technology
+| Technology | Purpose |
+|---|---|
+| HTML | Frontend structure |
+| CSS | Styling |
+| Bootstrap | Responsive design |
+| JavaScript | Application functionality |
+| JSON | Store product data |
+| JSON Server | Backend API |
+| Fetch API | API communication |
 
-Purpose
+## 4. Project Structure
 
-HTML
-
-Frontend structure
-
-CSS
-
-Styling
-
-Bootstrap
-
-Responsive design
-
-JavaScript
-
-Application functionality
-
-JSON
-
-Store product data
-
-JSON Server
-
-Backend API
-
-Fetch API
-
-API communication
-
-4. Project Structure
-
+```text
 product_management_system/
 │
 ├── index.html
@@ -52,76 +31,61 @@ product_management_system/
 ├── script.js
 ├── db.json
 └── README.md
+```
 
-5. Features
+## 5. Features
 
-Create Product: Add new products.
+1. **Create Product:** Add new products.
+2. **Read Products:** Display available products.
+3. **Update Product:** Edit existing product details.
+4. **Delete Product:** Remove products.
+5. **Search Product:** Search products by name or category.
+6. **Dashboard:** Display product count and inventory information.
 
-Read Products: Display available products.
+## 6. Installation and Setup
 
-Update Product: Edit existing product details.
-
-Delete Product: Remove products.
-
-Search Product: Search products by name or category.
-
-Dashboard: Display product count and inventory information.
-
-6. Installation and Setup
-
-Step 1: Install Node.js
-
+### Step 1: Install Node.js
 Download and install Node.js from https://nodejs.org/.
 
-Step 2: Install JSON Server
+### Step 2: Install JSON Server
 
+```bash
 npm install -g json-server
+```
 
-Step 3: Start the Backend
+### Step 3: Start the Backend
 
+```bash
 json-server db.json --port 3000
+```
 
-Step 4: Open the Frontend
+### Step 4: Open the Frontend
 
-Open index.html using the VS Code Live Server extension.
+Open `index.html` using the VS Code Live Server extension.
 
-7. API Endpoint
+## 7. API Endpoint
 
+```text
 http://localhost:3000/products
+```
 
-8. CRUD Operations
+## 8. CRUD Operations
 
-Operation
+| Operation | HTTP Method |
+|---|---|
+| Get Products | GET |
+| Add Product | POST |
+| Update Product | PUT |
+| Delete Product | DELETE |
 
-HTTP Method
+## 9. Data Flow
 
-Get Products
+1. User interacts with the frontend.
+2. JavaScript handles the user action.
+3. Fetch API sends a request to JSON Server.
+4. JSON Server reads or updates `db.json`.
+5. Updated product information is displayed on the webpage.
 
-GET
-
-Add Product
-
-POST
-
-Update Product
-
-PUT
-
-Delete Product
-
-DELETE
-
-9. Data Flow
-
-User interacts with the frontend.
-
-JavaScript handles the user action.
-
-Fetch API sends a request to JSON Server.
-
-JSON Server reads or updates db.json.
-
-
-10. Conclusion
+## 10. Conclusion
 
 This project demonstrates basic product management functionality using HTML, CSS, Bootstrap, JavaScript and JSON Server. It provides practical experience with CRUD operations, REST APIs and frontend-backend communication.
